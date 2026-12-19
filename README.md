@@ -1,19 +1,26 @@
+ <div align="center">
 
-<div align="center">
-
-  <!-- Hero Banner -->
-  <img src="assets/banner.png" alt="Siva Prasath GitHub Banner" width="100%" />
+  <!-- 3D Hero Banner -->
+  <img src="./assets/Banner.png"
+       alt="Siva Prasath Banner"
+       width="100%" />
 
   <br/><br/>
 
   <!-- Main Heading -->
   <h1>
-    👋 Hey there! I'm <span>Siva Prasath</span>
+    👋 Hey there! I'm Siva Prasath
   </h1>
 
+  <!-- Subtitle -->
   <h3>
-    AI & Data Science Student | Aspiring AI Engineer | Full-Stack Developer
+    AI & Data Science Student | Aspiring AI Engineer
   </h3>
+
+  <!-- Typing Animation -->
+  <!-- Your existing typing SVG code here -->
+
+</div>
 
   <!-- Animated Typing SVG -->
   <a href="https://github.com/sivaprasath-stark-industries">
