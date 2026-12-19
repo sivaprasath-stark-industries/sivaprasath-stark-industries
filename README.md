@@ -7,11 +7,43 @@
 
   <br/><br/>
 
-  <!-- Main Heading -->
+  <br/>
+
+<div align="center">
+
   <h1>
-    👋 Hey there! I'm Siva Prasath
+    👋 Hey there! I'm
+    <span>Siva Prasath</span>
   </h1>
 
+  <h3>
+    AI & Data Science Student | Aspiring AI Engineer | Full-Stack Developer
+  </h3>
+
+  <a href="https://readme-typing-svg.demolab.com">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Exploring+Artificial+Intelligence+%26+Machine+Learning;Building+Modern+Full-Stack+Applications;Creating+Intelligent+Digital+Solutions;Learning+Every+Day+%F0%9F%9A%80"
+      alt="Animated Typing Text"
+    />
+  </a>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-Student-0EA5E9?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/Full--Stack-Developer-22C55E?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-A78BFA?style=for-the-badge&labelColor=0D1117"/>
+
+  <br/><br/>
+
+  <a href="https://github.com/sivaprasath-stark-industries">
+    <img src="https://img.shields.io/github/followers/sivaprasath-stark-industries?style=for-the-badge&logo=github&label=Followers"/>
+  </a>
+
+</div>
+
+<br/>
+
+---
   <!-- Subtitle -->
   <h3>
     AI & Data Science Student | Aspiring AI Engineer
