@@ -1,12 +1,6 @@
+  <!-- Hero Banner -->
+  <a href="" target="_blank">
+    <img src="assets/developer-portfolio.webp" alt="" width="100%" style="border-radius: 12px; max-width: 900px;" />
+  </a>
 
-<div align="center">
-  <img src="./assets/developer-portfolio.webp"
-       width="100%"
-       alt="Siva Prasath Portfolio Banner" />
-</div>
-
-<h1 align="center">Hi, I'm Siva Prasath 👋</h1>
-
-<h3 align="center">
-AI & Data Science Student | AI Engineer | Full-Stack Developer
-</h3>
+  </div>
