@@ -1,3 +1,10 @@
+<div align="center">
+  <img
+    src="./assets/banner.png"
+    width="100%"
+    alt="Siva Prasath Portfolio Banner"
+  />
+</div>
 
 <div align="center">
 
