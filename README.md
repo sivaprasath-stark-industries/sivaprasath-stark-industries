@@ -43,17 +43,6 @@
 
 <br/>
 
----
-  <!-- Subtitle -->
-  <h3>
-    AI & Data Science Student | Aspiring AI Engineer
-  </h3>
-
-  <!-- Typing Animation -->
-  <!-- Your existing typing SVG code here -->
-
-</div>
-
   <!-- Animated Typing SVG -->
   <a href="https://github.com/sivaprasath-stark-industries">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Exploring+Artificial+Intelligence+%26+Machine+Learning;Building+Modern+Full-Stack+Applications;Turning+Ideas+Into+Real-World+Projects;Learning+Data+Science+%26+Cybersecurity;Creating+Intelligent+Digital+Solutions" alt="Typing SVG" />
