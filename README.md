@@ -6,17 +6,6 @@
   />
 </div>
 
-<div align="center">
-
-  <!-- HERO BANNER -->
-  <a href="https://github.com/sivaprasath-stark-industries">
-    <img src="./assets/Banner.png"
-         alt="Siva Prasath - Developer Banner"
-         width="100%" />
-  </a>
-
-  <br/><br/>
-
   <!-- INTRODUCTION -->
   <h1>👋 Hey there! I'm Siva Prasath</h1>
 
