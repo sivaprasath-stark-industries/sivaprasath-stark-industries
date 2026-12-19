@@ -6,11 +6,15 @@
   />
 </div>
 
-<p align="center"><b>⬛ 🟥　 SIVA PRASATH</b>　 /　 <a href="#work">WORK</a>　 /　 <a href="#stack">STACK</a>　 /　 <a href="#contact">CONTACT ↗</a></p>
+<p align="center"><b>SIVA PRASATH</b>　 /　 <a href="#work">WORK</a>　 /　 <a href="#stack">STACK</a>　 /　 <a href="#contact">CONTACT ↗</a></p>
 
 ---
 
-<sub>🟥　01 / 04　　ABOUT　　—　　COIMBATORE, INDIA</sub>
+```diff
+-  01   /   𝗔𝗕𝗢𝗨𝗧 𝗠𝗘
+```
+
+<sub>COIMBATORE, INDIA</sub>
 
 # I BUILD TOOLS FOR EVERYDAY TASKS.
 
@@ -20,7 +24,11 @@ Two questions behind my projects are *Where did my money go this month?* and *Ha
 
 <a name="work"></a>
 
-## 🟥　02　 /　 SELECTED WORK
+```diff
+-  02   /   𝗦𝗘𝗟𝗘𝗖𝗧𝗘𝗗 𝗪𝗢𝗥𝗞
+```
+
+## FOUR PROJECTS
 
 <table>
 <tr>
@@ -55,7 +63,11 @@ A personal AI assistant that takes requests in conversation and automates routin
 
 <a name="stack"></a>
 
-## 🟥　03　 /　 TECH STACK
+```diff
+-  03   /   𝗧𝗘𝗖𝗛 𝗦𝗧𝗔𝗖𝗞
+```
+
+## TOOLS I USE
 
 | Area | Technologies |
 | :--- | :--- |
@@ -71,7 +83,9 @@ A personal AI assistant that takes requests in conversation and automates routin
 
 <a name="contact"></a>
 
-<sub>🟥　04 / 04　　CONTACT</sub>
+```diff
+-  04   /   𝗖𝗢𝗡𝗧𝗔𝗖𝗧
+```
 
 ## LET’S BUILD TOGETHER ↗
 
